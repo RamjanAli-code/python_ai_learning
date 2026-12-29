@@ -40,7 +40,68 @@
 # else:
 #     print("Register Not Allowed")
 
-is_blocked=False
-if not is_blocked:
-    print("Account is active")
+# is_blocked=False
+# if not is_blocked:
+#     print("Account is active")
 
+
+#nested if else
+# age=23
+# has_id=True
+# if age>=18:
+#     if has_id:
+#         print("You can enter")
+#     else:
+#         print("ID is required")
+# else:
+#     print("You are underage")
+
+#marketplace role based access control
+# user_name=input("Enter your username:")
+# user_role=input("Enter your role: ").upper()
+
+# if user_role=="ADMIN":
+#     print("Welcome",user_name)
+#     print("You have fully access to the marketplace")
+# elif user_role=="SELLER":
+#     print("Welcome",user_name)
+#     print("You can add and manage your products")
+# elif user_role=="CUSTOMER":
+#     print("Welcome",user_name)
+#     print("You can browse and purchase products")
+# else:
+#     print("Invalid role. Access denied.")
+
+
+# practice01
+# num =int (input("Enter a number:"))
+# if num%2==0:
+#     print(num,"is even")
+# else:
+#     print(num,"is odd")
+
+# practice02
+# correct_username="ramjan"
+# correct_password="1234"
+# user_name=input("Enter your username:")
+# password=input("Enter your password:")
+# if user_name==correct_username:
+#     if password==correct_password:
+#         print("Welcome to Login",user_name)
+#     else:
+#         print("Invalid password")
+# else:
+#     print("Invalid user name")
+
+#practice3
+user_age=int(input("Enter your age: "))
+if user_age<0:
+    print("Invalid age! please enter a valid age")
+elif user_age<=12:
+    print("You are a child")
+elif user_age<=19:
+    print("You are a teenager")
+elif user_age<=59:
+    print("You are an adult")
+elif user_age>=60:
+    print("You are a senior citizen")
