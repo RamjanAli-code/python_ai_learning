@@ -1,0 +1,10 @@
+print("=====User Information=====")
+name =input("Enter your name:")
+age =int(input("Enter your age:"))
+country =input("Enter your country:")
+print("User Information:")
+print("Name:", name)
+print("Age:", age)
+print("Country:", country)
+
+print("Ai Learning your age next year will be:", age + 1)
